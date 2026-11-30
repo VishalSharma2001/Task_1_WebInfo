@@ -297,12 +297,8 @@ nav li a:hover {
     width: 100%;
     height: 100%;
     background-repeat: no-repeat;
-    
     display: grid;
-    /* grid-template-columns: 3fr 2fr; */
-    /* grid-template-columns: 500px 300px */
     grid-template-columns: 890px 534px;
-
     font-family: "Jost", "sans-serif";
 }
 
@@ -315,41 +311,31 @@ nav li a:hover {
 #content1box1 {
     color: white;
     text-align: center;
-    /* padding: 30px; */
     padding: 0px 30px 0px 30px;
-    /* margin: 22px; */
 }
 
 #container1banner {
-    /* justify-items: left; */
-    /* margin-right: 500px; */
     margin: 0px;
-    /* padding: 5px 14px 5px 14px; */
     padding: 6px 33px 6px 33px;
     border-radius: 50px 50px 50px 50px;
     font-family: "Jost", Sans-serif;
     font-size: 16px;
     font-weight: 400;
     background-color: #E05A354D;
-    /* border-color: #E05a35; */
     border: 1px solid #E05a35;
 }
 
 .content1box1head {
-    /* margin-top: 50%; */
 
 
     margin-top: 98px;
     margin-top: 62px;
-    /* font-size: 32px; */
     padding: 0px 16px;
-    /* font-weight: bold; */
     text-align: left;
     margin-left: 40px;
 }
 
 .content1box1head h1 {
-    /* padding: 7px 0px 5px 0px; */
     padding: 29px 0px 19px 0px;
     font-family: "Jost", Sans-serif;
     font-size: 67px;
@@ -370,18 +356,13 @@ nav li a:hover {
 .content1box1para {
 
     font-size: 19px;
-    /* font-weight: bold; */
     text-align: left;
 
-    /* padding: 27px 60px; */
     padding: 27px 319px 27px 60px;
     ;
     font-family: "Jost", Sans-serif;
     font-size: 18px;
     font-weight: 300;
-    /* display: flex; */
-    /* justify-items: left; */
-    /* align-items: left; */
 }
 
 .content1box1para button {
@@ -390,47 +371,33 @@ nav li a:hover {
 }
 
 #container1button {
-    /* display: grid;
-    justify-items: left; */
-    /* margin-right: 670px; */
+    
     width: 208px;
     height: 50px;
-    /* font-weight: normal; */
     font-family: "Jost", "Sans-serif";
     font-size: 18px;
     font-weight: 500;
-    /* margin-right: 635px; */
 
 }
 
 
 #content1box2 {
-    /* background-image: url(images/Hero-banner-1.webp); */
-    /* margin-right: 29px; */
     padding: 0px 27px 0px 0px;
 }
 
-/* .content1box img { */
-/* width: 590px;
-    height: 846px; */
-/* } */
+
 
 /* css End for container1 */
 
 .container2 {
     /* border: 2px solid gold; */
     display: grid;
-    /* grid-template-rows: 1fr 2fr; */
 
     background-color: #0E1117;
     padding: 90px 0px;
 }
 
 .container2box1 {
-
-    /* border: 2px solid red; */
-    /* padding: 22px; */
-    /* padding: 22px 22px 22px 48px; */
     padding: 41px 0px 0px 71px;
 }
 
@@ -439,11 +406,7 @@ nav li a:hover {
     grid-template-columns: 2fr 1fr;
 }
 
-/* .container2box1card { */
-/* border: 2px solid #35e057; */
-/* justify-content: center; */
-/* align-content: center; */
-/* } */
+
 #container2box1flexbutton {
     display: flex;
     justify-content: center;
@@ -471,21 +434,16 @@ nav li a:hover {
 }
 
 .banner {
-    /* background-color: #E05a354D; */
-    /* background-color: #E05a35; */
     display: inline;
     border-radius: 28px;
-    /* margin-left: 83px; */
     color: white;
     margin: 31px;
     padding: 7px 32px 7px 32px;
-    /* font-size: 18px; */
 
     font-family: "Jost", Sans-serif;
     font-size: 16px;
     font-weight: 400;
     background-color: #E05A354D;
-    /* border-color: #E05a35; */
     border: 1px solid #E05a35;
 }
 
@@ -506,36 +464,22 @@ nav li a:hover {
     color: #4BBFF0;
 }
 
-/* .container2box2 { */
-/* border: 2px solid red; */
 
-/* } */
 
 .container2box2cards {
-    /* display: grid; */
-    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
     display: flex;
     flex-direction: row;
     padding: 0px 125px 14px 101px;
-    /* gap: 25px; */
 
     margin: 0px;
-    /* border: 2px solid #303030; */
-    /* grid-gap: 10px; */
-    /* padding:  50px 32px 50px; */
-    /* padding: 33px 68px 44px 68px; */
-
-    /* font-family: "Jost", "Sans-serif"; */
+     
 }
 
 .container2box2card {
     /* border: 2px solid blue; */
-    /* padding: 46px; */
     margin: 0px;
     border: 2px solid black;
     background-color: #333333a1;
-    /* color: black; */
-    /* background-color: #FFFFFF1A; */
     border-radius: 20px;
     padding: 20px;
     margin: 0px 15px 0px 15px;
@@ -543,8 +487,6 @@ nav li a:hover {
 }
 
 .container2svg {
-    /* width: 1em; */
-    /* height: 1em; */
     width: 50px;
     height: 50px;
     border-radius: 30px;
@@ -563,7 +505,6 @@ nav li a:hover {
 .container2box2card h3 {
     font-family: "Jost", "Sans-serif";
     font-size: 25px;
-    /* padding: 25px; */
     color: white;
     font-weight: 500;
     padding: 20px 0px 0px 0px;
@@ -572,15 +513,13 @@ nav li a:hover {
 .container2box2card p {
     font-family: "Jost", "Sans-serif";
     font-size: 18px;
-    /* padding: 18px; */
     color: white;
     font-weight: 300;
     margin: 22px 0px 22px 0px;
 }
 
 .container2box2 button {
-    /* color: #35e057;
-    display: inline; */
+    
 
     color: white;
     display: flex;
@@ -591,7 +530,6 @@ nav li a:hover {
     align-items: center;
     background-color: white;
     border: none;
-    /* margin: 10px; */
     font-family: "Jost", Sans-serif;
     font-size: 18px;
     font-weight: 500;
@@ -601,14 +539,11 @@ nav li a:hover {
 
 .container2box2 button:hover {
     transform: scale(1.08);
-    /* background-color: #E05a35; */
-    /* color: white; */
+   
 }
 
 .round {
-    /* color: ; */
-    /* background-color: #E05a35; */
-    /* border-radius: 35px; */
+ 
     display: flex;
     justify-content: center;
     align-items: center;
@@ -621,17 +556,12 @@ nav li a:hover {
 .container3 {
     /* border: 2px solid salmon; */
     background-image: url(images/Webinfo-home-services.png);
-    /* margin-top: 30px; */
     padding: 80px 0px;
     background-repeat: no-repeat;
     background-color: #0E1117;
 }
 
 .container3box1 {
-    /* border: 2px solid rgb(97, 195, 31); */
-    /* display: flex; */
-    /* flex-direction: column; */
-    /* grid-template-rows: 1fr 1fr 1fr; */
     text-align: center;
     justify-items: center;
 
@@ -641,7 +571,6 @@ nav li a:hover {
     background-color: #E05a35;
     display: inline;
     border-radius: 28px;
-    /* margin-left: 83px; */
     font-weight: bold;
     color: white;
     margin: 21px;
@@ -660,7 +589,6 @@ nav li a:hover {
     font-size: 16px;
     font-weight: 400;
     background-color: #E05A354D;
-    /* border-color: #E05a35; */
     border: 1px solid #E05a35;
     width: max-content;
     align-items: center;
@@ -669,7 +597,6 @@ nav li a:hover {
 
 .container3box1 h1 {
     padding: 20px 13px 5px 13px;
-    /* padding: 5px 13px; */
     font-family: "Jost", Sans-serif;
     font-size: 50px;
     font-weight: 500;
@@ -685,32 +612,21 @@ nav li a:hover {
     color: #FFFFFF;
 }
 
-.container3box2 {
-    /* border: 2px solid rgb(41, 31, 182); */
-    /* padding: 55px; */
-    /* padding: 55px 85px 55px 85px; */
-}
-
 .container3box2items {
     display: flex;
     flex-direction: row;
     justify-items: center;
     align-items: center;
     justify-content: center;
-    /* grid-template-columns: 1fr 1fr 1fr; */
     gap: 45px;
     border-radius: 3px;
-    /* padding: 5px 80px; */
     padding: 5px 125px;
 }
 
 .container3box2item {
     border-radius: 25px;
     border: 2px solid #b55e46;
-    /* box-shadow: 
-    inset 0 0 10px #b55e46,
-    0 0 10px #b55e46,
-    0 0 30px #b55e46; */
+    
     box-shadow: 0px 0px 10px 3px rgba(255, 72.61667235001275, 72.61667235001275, 0.5);
     background-color: #0E1117;
     padding: 20px;
@@ -723,7 +639,6 @@ nav li a:hover {
 
 .container3box2item img {
     border-radius: 15px;
-    /* padding: 25px; */
 }
 
 .container3box2allitems {
@@ -736,7 +651,6 @@ nav li a:hover {
 
     color: #E05a35;
     display: flex;
-    /* padding: 6px 33px 6px 33px; */
     border-radius: 50px 50px 50px 50px;
     font-family: "Jost", "Sans-serif";
     font-size: 14px;
@@ -756,8 +670,6 @@ nav li a:hover {
 }
 
 .container3box2item h2 {
-    /* padding: 11px; */
-    /* margin: 14px 14px 9px 14px; */
     color: white;
     padding: 20px 0px 0px 0px;
     font-family: "Jost", "Sans-serif";
@@ -778,11 +690,10 @@ nav li a:hover {
 
 .container3image {
     border-radius: 35px;
-    /* padding: 20px; */
+    
 }
 
 #viewprobutton {
-    /* margin-left: 21px; */
     background-color: #0E1117;
     color: #E05a35;
     border: 2px solid #E05a35;
@@ -791,31 +702,21 @@ nav li a:hover {
 
 }
 
-/* .container3box2item:nth-child(2){
-     color: #4BBFF0; 
-    background-color: aqua;
-}*/
+
 #container3box2banner2 {
     background-color: #4BBFF045;
-    /* color: #4BBFF0; */
     color: #4BBFF0;
-    /* display: inline; */
     padding: 6px 33px 6px 33px;
-    /* gap: 4px;
-    padding: 7px 20px; */
+    
     border-radius: 50px 50px 50px 50px;
     font-family: "Jost", "Sans-serif";
     font-size: 14px;
     font-weight: 400;
-    /* border-color: #E05a35; */
-
-    /* border: 1px solid #0aaaa6; */
     border: 1px solid #4BBFF0;
 }
 
 .container3box2bannner2 {
     display: flex;
-    /* padding: 6px 33px 6px 33px; */
     border-radius: 50px 50px 50px 50px;
     font-family: "Jost", "Sans-serif";
     font-size: 14px;
@@ -833,7 +734,6 @@ nav li a:hover {
 }
 
 .container3box3 {
-    /* border: 2px solid rgb(189, 31, 105); */
     display: grid;
     justify-items: center;
     margin: 40px 0px;
@@ -845,7 +745,6 @@ nav li a:hover {
 .container4 {
     /* border: 2px solid rgb(0, 255, 110); */
     background-color: #0E1117;
-    /* padding: 2px; */
     padding: 0px 125px 100px 125px;
 
 }
@@ -854,28 +753,19 @@ nav li a:hover {
     /* border: 2px solid rgb(11, 224, 203); */
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    /* grid-gap: 1fr; */
-    /* justify-items: center; */
-
-
+   
     text-align: center;
-    /* margin-bottom: 25px; */
-    /* margin-top: 4px; */
-    /* padding: 0px 125px 100px 125px; */
+    
     gap: 35px;
 
 }
 
 .container4item {
-    /* font-weight: bold; */
     border: 2px solid #b55e46;
-    ;
-    /* background-color: #0E1117; */
+    
     color: white;
     padding: 30px;
-    /* margin: 0px 20px 0px 20px; */
-    /* border-radius: 10px 50px 10px 50px; */
-    /* text-align: left; */
+    
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -884,25 +774,18 @@ nav li a:hover {
 }
 
 .container4item svg {
-    /* display: block; */
-    /* height: 1em; */
-    /* position: relative; */
-    /* width: 1em; */
-    /* fill: #E05a35; */
-    /* height: 48px; */
-    /* weight: 48px; ; */
+  
 
     fill: #E05a35;
     color: #E05a35;
     height: 24px;
     width: 24px;
-    /* border-radius: 10px; */
+    
 }
 
 .container4svgspan {
     width: 84px;
     height: 48px;
-    /* background-color: white; */
     align-items: center;
     justify-content: center;
     display: flex;
@@ -919,16 +802,14 @@ nav li a:hover {
 }
 
 .container4item h1 {
-    /* font-weight: bold; */
-    /* padding: 5px */
+    
     font-family: "Jost", Sans-serif;
     font-size: 30px;
     font-weight: 500;
 }
 
 .container4item p {
-    /* font-weight: bold;
-    padding: 5px */
+   
     font-family: "Jost", Sans-serif;
     font-size: 18px;
     font-weight: 300;
@@ -941,7 +822,6 @@ nav li a:hover {
     border-color: #E05a35;
     box-shadow: 0px 0px 10px 3px rgba(255, 72.61667235001275, 72.61667235001275, 0.5);
     transition: background-color 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
-    /* margin: 0px 20px 0px 20px; */
     display: flex;
     gap: 35px;
     text-align: left;
@@ -956,7 +836,6 @@ nav li a:hover {
     border-color: #4BBFF0;
     box-shadow: 0px 1px 10px 7px rgba(75.00000000000001, 191.0000000000002, 239.99999999999997, 0.27058823529411763);
     transition: background-color 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
-    /* margin: 0px 20px 0px 20px; */
     display: flex;
     gap: 35px;
     text-align: left;
@@ -970,7 +849,6 @@ nav li a:hover {
     border-color: #E05a35;
     box-shadow: 0px 0px 10px 3px rgba(255, 72.61667235001275, 72.61667235001275, 0.5);
     transition: background-color 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
-    /* margin: 0px 20px 0px 20px; */
     display: flex;
     gap: 35px;
     text-align: left;
@@ -986,7 +864,6 @@ nav li a:hover {
     border-color: #4BBFF0;
     box-shadow: 0px 1px 10px 7px rgba(75.00000000000001, 191.0000000000002, 239.99999999999997, 0.27058823529411763);
     transition: background-color 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
-    /* margin: 0px 20px 0px 20px; */
     display: flex;
     gap: 35px;
     text-align: left;
@@ -994,9 +871,7 @@ nav li a:hover {
 
 /* container4 CSS End here */
 .container5 {
-    /* border: 2px solid sandybrown; */
-    /* display: grid; */
-    /* grid-template-rows: 1fr 4fr; */
+    
     background-image: url(images/Webinfo-home-services.png);
     background-repeat: no-repeat;
     color: white;
@@ -1004,12 +879,10 @@ nav li a:hover {
 }
 
 .container5box1 {
-    /* border: 2px solid cornflowerblue; */
     display: flex;
     justify-items: center;
     align-items: center;
     justify-content: center;
-    /* margin: 10px; */
     text-align: center;
     padding: 0px 265px;
 
@@ -1018,8 +891,7 @@ nav li a:hover {
 .container5box1 h1 {
     /* border: 2px solid cornflowerblue; */
     font-size: 70px;
-    /* color: white; */
-    /* font-weight: 500px; */
+    
     font-family: "Jost", Sans-serif;
     font-size: 70px;
     font-weight: 500;
@@ -1035,38 +907,27 @@ nav li a:hover {
 }
 
 .container5box2items {
-    /* display: grid; */
-    /* grid-template-columns: 1fr 1fr; */
+   
     display: flex;
     flex-direction: row;
-    /* padding: 9px; */
-    /* padding: 5px 47px; */
+   
     gap: 20px;
 }
 
-/* .container5box2item {
-    border: 2px solid violet;
 
-}  */
 #container5box2item1id {
-    /* padding: 10px; */
-    /* margin: 0px 20px 0px 0px; */
     height: 700px;
     object-fit: contain;
     object-position: center center;
 }
 
 #container5box2item2id {
-    /* margin-top: 23px; */
     display: flex;
     flex-direction: column;
     margin-top: 70px;
 }
 
-.container5box2 img {
-    /* width: 650px; */
-    /* height: 500px; */
-}
+
 
 .container5box2banner {
     display: inline;
@@ -1077,7 +938,6 @@ nav li a:hover {
     font-size: 16px;
     font-weight: 400;
     background-color: #E05A354D;
-    /* border-color: #E05a35; */
     border: 1px solid #E05a35;
     width: max-content;
     align-items: center;
@@ -1086,7 +946,6 @@ nav li a:hover {
 
 .container5box2item h1 {
     padding: 12px;
-    /* margin: 10px; */
     font-family: "Jost", Sans-serif;
     font-size: 50px;
     font-weight: 500;
@@ -1098,7 +957,6 @@ nav li a:hover {
 
 .container5box2item h2 {
     padding: 12px;
-    /* margin: 10px; */
 
     font-family: "Jost", Sans-serif;
     font-size: 22px;
@@ -1108,7 +966,6 @@ nav li a:hover {
 
 .container5box2item p {
     padding: 12px;
-    /* margin: 10px; */
     text-align: left;
     font-family: "Jost", Sans-serif;
     font-size: 18px;
@@ -1120,15 +977,12 @@ nav li a:hover {
     display: inline;
     width: 208px;
     height: 50px;
-    /* background-color: #E05a35; */
     background-color: transparent;
     border: 2px solid white;
     color: white;
 
     border-radius: 10px;
-    /* border: none; */
     transition: transform 0.2s ease;
-    /* margin-left: 15px; */
 
     font-family: "Jost", Sans-serif;
     font-size: 18px;
@@ -1145,7 +999,6 @@ nav li a:hover {
 
 .container5buttons {
     padding: 12px;
-    /* margin: 10px; */
     display: flex;
     flex-direction: row;
     gap: 40px;
@@ -1154,9 +1007,7 @@ nav li a:hover {
 /* container5 Css End header */
 
 .container6 {
-    /* border: 2px solid salmon; */
-    /* padding: 47px 90px; */
-    /* padding: 5px 125px; */
+   
     background-color: #0E1117;
     color: white;
     padding: 80px 0px 50px 0px;
@@ -1182,7 +1033,6 @@ nav li a:hover {
 }
 
 .container6box2banner {
-    /* display: inline; */
     color: white;
     padding: 6px 33px 6px 33px;
     border-radius: 50px 50px 50px 50px;
@@ -1190,7 +1040,6 @@ nav li a:hover {
     font-size: 16px;
     font-weight: 400;
     background-color: #E05A354D;
-    /* border-color: #E05a35; */
     border: 1px solid #E05a35;
     width: max-content;
     align-items: center;
@@ -1206,12 +1055,10 @@ nav li a:hover {
     width: 245px;
     padding: 12px;
     margin: 10px;
-    /* margin: 25px 0px 0px 22px; */
 }
 
 .container6box2items h1 {
     padding: 12px;
-    /* margin: 10px; */
 
     font-family: "Jost", Sans-serif;
     font-size: 50px;
@@ -1224,7 +1071,6 @@ nav li a:hover {
 
 .container6box2items p {
     padding: 12px;
-    /* margin: 10px; */
     font-family: "Jost", Sans-serif;
     font-size: 18px;
     font-weight: 300;
@@ -1245,15 +1091,11 @@ nav li a:hover {
     /* border: 2px solid rgb(114, 171, 250); */
     display: flex;
     flex-direction: row;
-    /* padding: 5px 125px; */
     padding: 18px 103px;
     gap: 15px;
 }
 
-/* .container7box { */
-/* border: 2px solid rgb(116, 250, 114); */
 
-/* } */
 .container7banner {
     color: white;
     padding: 6px 33px 6px 33px;
@@ -1262,7 +1104,6 @@ nav li a:hover {
     font-size: 16px;
     font-weight: 400;
     background-color: #E05A354D;
-    /* border-color: #E05a35; */
     border: 1px solid #E05a35;
     width: max-content;
     align-items: center;
@@ -1270,9 +1111,7 @@ nav li a:hover {
 }
 
 .container7box h1 {
-    /* margin: 10px; */
     padding: 25px;
-    /* font-size: 55px; */
     font-family: "Jost", Sans-serif;
     font-size: 50px;
     font-weight: 500;
@@ -1283,9 +1122,7 @@ nav li a:hover {
 }
 
 .container7box p {
-    /* margin: 10px; */
     padding: 25px;
-    /* font-size: 18px; */
     font-family: "Jost", Sans-serif;
     font-size: 18px;
     font-weight: 300;
@@ -1293,37 +1130,28 @@ nav li a:hover {
 
 #container7button {
     width: 430px;
-    /* margin: 21px; */
-    /* padding: 14px; */
+    
 }
 
 .container7box img {
     border-radius: 25px;
-    /* margin-top: 308px; */
-    /* padding: 25px; */
+    
 
 }
 
 
-.container7box1items {
-    /* border: 2px solid black; */
-    /* padding: 50px; */
 
-}
 #container7box2id{
     margin-top:48px ;
 }
 
 
 .container7imgcarosual {
-    /* min-height: 100dvh; */
     width: 701px;
     height: 165px;
 
-    /* background-color:  #070810; */
     color: white;
     font-family: Poppins, sans-serif;
-    /* padding: min(3em, 10%); */
 }
 
 .carousel1 {
@@ -1345,9 +1173,7 @@ nav li a:hover {
     content: '>';
     font-size: 30px;
     border: none;
-    /* background-color:  #6f2aff; */
     font-family: Consolas;
-    /* font-size: 3rem; */
     color: #E05a35;
     height: 40px;
     width: 40px;
@@ -1377,10 +1203,8 @@ nav li a:hover {
 .card1 {
     scroll-snap-align: start;
     flex: 0 0 14em;
-    /* height: 12em; */
     aspect-ratio: 5 / 3;
-    /* background-color: #242738; */
-    /* padding: 1em; */
+    
     border-radius: .5em;
     text-align: center;
     align-content: center;
@@ -1432,7 +1256,6 @@ nav li a:hover {
 .container8 {
     /* border: 2px solid rgb(0, 255, 110); */
     background-color: #0E1117;
-    /* padding: 2px; */
     padding: 50px 125px 50px 125px;
 
 }
@@ -1441,28 +1264,20 @@ nav li a:hover {
     /* border: 2px solid rgb(11, 224, 203); */
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    /* grid-gap: 1fr; */
-    /* justify-items: center; */
+    
 
 
     text-align: center;
-    /* margin-bottom: 25px; */
-    /* margin-top: 4px; */
-    /* padding: 0px 125px 100px 125px; */
+    
     gap: 35px;
 
 }
 
 .container8item {
-    /* font-weight: bold; */
     border: 2px solid #b55e46;
-    ;
-    /* background-color: #0E1117; */
+    
     color: white;
     padding: 30px;
-    /* margin: 0px 20px 0px 20px; */
-    /* border-radius: 10px 50px 10px 50px; */
-    /* text-align: left; */
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -1471,25 +1286,16 @@ nav li a:hover {
 }
 
 .container8item svg {
-    /* display: block; */
-    /* height: 1em; */
-    /* position: relative; */
-    /* width: 1em; */
-    /* fill: #E05a35; */
-    /* height: 48px; */
-    /* weight: 48px; ; */
+    
 
     fill: #E05a35;
     color: #E05a35;
     height: 24px;
     width: 24px;
-    /* border-radius: 10px; */
 }
 
 .container8svgspan {
-    /* width: 84px; */
-    /* height: 48px; */
-    /* background-color: white; */
+    
     width: 48px;
     height: 48px;
     align-items: center;
@@ -1508,16 +1314,14 @@ nav li a:hover {
 }
 
 .container8item h1 {
-    /* font-weight: bold; */
-    /* padding: 5px */
+    
     font-family: "Jost", Sans-serif;
     font-size: 30px;
     font-weight: 500;
 }
 
 .container8item p {
-    /* font-weight: bold;
-    padding: 5px */
+   
     font-family: "Jost", Sans-serif;
     font-size: 18px;
     font-weight: 300;
@@ -1530,10 +1334,7 @@ nav li a:hover {
     border-color: #E05a35;
     box-shadow: 0px 0px 10px 3px rgba(255, 72.61667235001275, 72.61667235001275, 0.5);
     transition: background-color 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
-    /* margin: 0px 20px 0px 20px; */
-
-    /* gap: 35px; */
-    /* text-align: left; */
+    
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -1548,7 +1349,6 @@ nav li a:hover {
     border-color: #4BBFF0;
     box-shadow: 0px 1px 10px 7px rgba(75.00000000000001, 191.0000000000002, 239.99999999999997, 0.27058823529411763);
     transition: background-color 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
-    /* margin: 0px 20px 0px 20px; */
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -1562,7 +1362,6 @@ nav li a:hover {
     border-color: #E05a35;
     box-shadow: 0px 0px 10px 3px rgba(255, 72.61667235001275, 72.61667235001275, 0.5);
     transition: background-color 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
-    /* margin: 0px 20px 0px 20px; */
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -1578,16 +1377,12 @@ nav li a:hover {
     border-color: #4BBFF0;
     box-shadow: 0px 1px 10px 7px rgba(75.00000000000001, 191.0000000000002, 239.99999999999997, 0.27058823529411763);
     transition: background-color 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
-    /* margin: 0px 20px 0px 20px; */
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-/* .container8h1 {
-    text-align: center;
-    font-size: 22px;
-} */
+
 
 /* container 9 CSS END */
 .container9 {
@@ -1613,7 +1408,6 @@ nav li a:hover {
 }
 
 .container9items h2 {
-    /* font-size: 40px; */
     padding: 5px;
     font-family: "Jost", Sans-serif;
     font-size: 18px;
@@ -1630,11 +1424,7 @@ nav li a:hover {
 
 .container9buttons {
     display: flex;
-    /* justify-items: center; */
-    /* align-items: center; */
     justify-content: center;
-    /* border: 2px solid aqua; */
-    /* padding: 30px; */
     gap: 30px;
 
 }
@@ -1669,7 +1459,6 @@ nav li a:hover {
     /* border: 2px solid red; */
     background-image: url(images/resized_webinfo-Footer-bg.png);
     color: white;
-    /* padding: 2px 38px; */
     padding: 2px 61px;
     background-repeat: no-repeat;
 
@@ -1679,14 +1468,12 @@ nav li a:hover {
     /* border: 2px solid goldenrod; */
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    /* padding: 18px 50px; */
     padding: 0px 34px;
 
 }
 
 .container10card {
-    /* border: 2px solid chartreuse; */
-    /* padding: 74px 5px; */
+   
     padding: 62px 5px;
 
 }
@@ -1708,16 +1495,13 @@ nav li a:hover {
     border: none;
     text-decoration: none;
     padding: 0px;
-    /* margin: 5px; */
 }
 
 #container10card2 {
-    /* padding: 0px 5px; */
     margin-left: 18px;
 }
 
 #container10card2 h2 {
-    /* font-size: 35px; */
     font-family: "Jost", Sans-serif;
     font-size: 30px;
     font-weight: 500;
@@ -1738,10 +1522,8 @@ nav li a:hover {
 #container10card2 li a {
     text-decoration: none;
     list-style-type: none;
-    /* font-size: 18px; */
     color: white;
     cursor: pointer;
-    /* margin: 1px; */
     font-family: "Jost", Sans-serif;
     font-size: 16px;
     font-weight: 400;
@@ -1758,7 +1540,6 @@ nav li a:hover {
 
 #container10card1 p {
 
-    /* font-size: 21px; */
     padding: 30px 77px 33px 0px;
     font-family: "Jost", Sans-serif;
     font-size: 20px;
@@ -1774,7 +1555,6 @@ nav li a:hover {
 }
 
 #container10card3 h3 {
-    /* font-size: 21px; */
     padding: 0px 4px;
     margin-top: 27px;
     font-family: "Jost", Sans-serif;
@@ -1882,7 +1662,6 @@ nav li a:hover {
 }
 
 #container11box1 {
-    /* padding: 1px; */
     text-align: left;
 
     font-family: "Jost", Sans-serif;
@@ -1939,15 +1718,12 @@ nav li a:hover {
 
 .whatsapp {
     left: 20px;
-    /* background-color: #007bff; */
     background-color: #ff6b35;
-    /* background-color: #25D366; */
 }
 
 .telegram {
     right: 20px;
     background-color: #25D366;
-    /* background-color: #007bff; */
 }
 
 .skybluebutton {
