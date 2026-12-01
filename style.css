@@ -1218,6 +1218,12 @@ nav li a:hover {
         width: 28px;
     font-size: 24px;
 }
+.logogrid h4{
+    font-family: "Jost";
+        color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+}
 /* logo div end */
 .container7 {
     /* border: 2px solid salmon; */
